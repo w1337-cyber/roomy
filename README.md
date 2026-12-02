@@ -2,9 +2,7 @@
 
 A small buddy in the corner of your Mac that makes room on your disk.
 It finds caches, build leftovers and old installers, says how much it can clear,
-and clears it with one click. Open source, no account, no internet, no AI cost.
-
-Working name. Started 2 December 2026.
+and clears it with one click. Open source, no account, no internet.
 
 ## How it stays safe
 
@@ -31,3 +29,7 @@ Needs macOS 14 and Swift (Xcode command line tools).
 - Signed download for other people (Developer ID and notarization).
 - Larger, older files in Downloads as a "you decide" list, never cleared automatically.
 - An optional local model that explains unknown big folders in one sentence.
+
+## License
+
+GPL-3.0. See `LICENSE` and `COPYRIGHT.md` (name, paid versions, contributions).
